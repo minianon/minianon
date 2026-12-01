@@ -29,7 +29,9 @@ I'm a Python developer at **Vitti Capital**. Previously, I interned at **Microso
 
 ## Along the way
 
-- Winner, [SaaS Market Competition](https://x.com/joni_vrbt/status/2028263528583348552?s=20) · Second place, [Vibeathon](https://x.com/joni_vrbt/status/2042710597704519848?s=20)
+- Winner, [SaaS Market Competition](https://x.com/joni_vrbt/status/2028263528583348552?s=20)
+- Prize winner (2nd place), [Vibeathon](https://x.com/joni_vrbt/status/2042710597704519848?s=20)
+- 7th place, New Year Codeathon 2025 — organized by Saksham AI and supported by Microsoft
 - Published patent application; **Edu Hub** research accepted at two academic conferences
 - [LeetCode](https://leetcode.com/u/minianon/): 1,350+ problems solved
 
