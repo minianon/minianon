@@ -27,12 +27,6 @@ I'm a Python developer at **Vitti Capital**. Previously, I interned at **Microso
 
 </details>
 
-## Engineering interests
-
-- **Languages:** Python, TypeScript, JavaScript, Go, C++ and SQL
-- **Applications:** React, Next.js, FastAPI, Node.js and PostgreSQL
-- **Systems:** Kubernetes, Docker, distributed systems, real-time applications and AI workflows
-
 ## Along the way
 
 - Winner, [SaaS Market Competition](https://x.com/joni_vrbt/status/2028263528583348552?s=20) · Second place, [Vibeathon](https://x.com/joni_vrbt/status/2042710597704519848?s=20)
