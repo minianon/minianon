@@ -2,7 +2,7 @@
 
 I'm a software engineer and independent product builder, known online as **Mini Anon**. I build things I wish existed.
 
-Previously at **Microsoft (Azure Edge + Platform)**, I worked on distributed systems and Kubernetes. My interests span backend engineering, AI-powered applications, developer tools and building useful products from scratch.
+I'm a Python developer at **Vitti Capital**. Previously, I interned at **Microsoft (Azure Edge + Platform)**, working on distributed systems and Kubernetes. My interests span backend engineering, AI-powered applications, developer tools and building useful products from scratch.
 
 [Portfolio](https://minianon.in) · [LinkedIn](https://www.linkedin.com/in/minianon) · [X](https://x.com/minianondev) · [Medium](https://medium.com/@minianon)
 
@@ -50,7 +50,7 @@ Explore my [learning resources, mentorship and community](https://topmate.io/tus
 <details>
 <summary>Free resources for developers</summary>
 
-- [System Design](https://github.com/minianon/System-Design): designing systems at scale
+- [System Design](https://github.com/minianon/System-Design): a free learning resource based on [Karan Pratap Singh's System Design course](https://github.com/karanpratapsingh/system-design)
 - One-shot revision notes: [OS](https://github.com/minianon/1Shot-OS) · [DBMS](https://github.com/minianon/1Shot-DBMS) · [CN](https://github.com/minianon/1Shot-CN) · [SQL](https://github.com/minianon/1Shot-SQL) · [OOPS](https://github.com/minianon/1Shot-OOPS)
 - [Company-wise LeetCode questions](https://github.com/minianon/LeetCode-Questions-CompanyWise)
 - [Common HR interview questions](https://github.com/minianon/Most-common-HR-interview-questions)
