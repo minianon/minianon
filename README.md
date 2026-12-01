@@ -1,6 +1,6 @@
 # Hi, I'm Tushar 👋
 
-I'm a software engineer and independent product builder, known online as **Mini Anon**. I build things I wish existed.
+I'm a software engineer and independent product builder, known online as **Mini Anon**.
 
 I'm a Python developer at **Vitti Capital**. Previously, I interned at **Microsoft (Azure Edge + Platform)**, working on distributed systems and Kubernetes. My interests span backend engineering, AI-powered applications, developer tools and building useful products from scratch.
 
