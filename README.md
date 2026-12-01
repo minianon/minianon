@@ -1,25 +1,25 @@
 # Hi, I'm Tushar 👋
 
-Software engineer working on AI products and distributed systems.
-Currently building trading infrastructure and real-time systems at **Vitti Capital**.
-Previously a Software Engineer Intern at **Microsoft**, where I built a sharded Kubernetes controller using consistent hashing for scalable workload distribution.
+I'm a software engineer and independent product builder, known online as **Mini Anon**. I build things I wish existed.
 
-[Portfolio](https://minianon.in) · [LinkedIn](https://www.linkedin.com/in/minianon) · [Medium](https://medium.com/@minianon) · [Email](mailto:tusharbhardwaj2617@gmail.com)
+Previously at **Microsoft (Azure Edge + Platform)**, I worked on distributed systems and Kubernetes. My interests span backend engineering, AI-powered applications, developer tools and building useful products from scratch.
 
----
+[Portfolio](https://minianon.in) · [LinkedIn](https://www.linkedin.com/in/minianon) · [X](https://x.com/minianondev) · [Medium](https://medium.com/@minianon)
 
-### What I'm building
+## Featured projects
 
-- [**Weaave**](https://weaave.minianon.in): visual AI workflow builder with parallel execution, background jobs, and media processing · [code](https://github.com/minianon/weaave)
-- [**ShortlistMe**](https://shortlistme.site): turns your resume into a live portfolio website, with analytics · [demo](https://www.youtube.com/watch?v=4nCCIvL8SvQ) · [code](https://github.com/minianon/ShortlistMe)
-- [**HireLens**](https://lens.minianon.in): AI resume screening that ranks candidates and spots skill gaps · [code](https://github.com/minianon/HireLens)
-- [**MiniLink**](https://link.minianon.in): a simpler link-in-bio platform · [demo](https://www.youtube.com/watch?v=BVS7qoXoRCs)
+| Project | What it does | Explore |
+| --- | --- | --- |
+| **Weaave** | Visual AI workflows with parallel execution and background processing. | [Live](https://weaave.minianon.in) · [Code](https://github.com/minianon/weaave) |
+| **ShortlistMe** | Turn a resume into a live portfolio with analytics. | [Live](https://shortlistme.site) · [Code](https://github.com/minianon/ShortlistMe) |
+| **MiniMock** | Browser-based visual mockups for design, prototyping and storytelling. | [Live](https://mock.minianon.in) · [Code](https://github.com/minianon/MiniMock) |
+| **PulseAI Prep** | Voice-based AI interview practice and feedback. | [Live](https://ai-interview-platform-pink.vercel.app) · [Code](https://github.com/minianon/PulseAI) |
+| **HireLens** | AI-assisted resume review and candidate comparison for human reviewers. | [Live](https://lens.minianon.in) · [Code](https://github.com/minianon/HireLens) |
+| **MiniLink** | A simple link-in-bio platform. | [Live](https://link.minianon.in) · [Demo](https://www.youtube.com/watch?v=BVS7qoXoRCs) |
 
 <details>
 <summary>More projects</summary>
 
-- [**PulseAI Prep**](https://ai-interview-platform-pink.vercel.app): AI mock interviews with a real-time voice assistant · [code](https://github.com/minianon/PulseAI)
-- [**MiniMock**](https://mock.minianon.in): instant chat, social media, and AI mockup generator · [code](https://github.com/minianon/MiniMock)
 - [**MiniRizz**](https://rizz.minianon.in): AI wingman for better replies · [code](https://github.com/minianon/minirizz)
 - [**AnonBeats**](https://beats.minianon.in): personal, ad-free music player · [code](https://github.com/minianon/AnonBeats)
 - [**Canvas Editor**](https://canvas.minianon.in): minimal 2D canvas editor with cloud persistence · [code](https://github.com/minianon/Canvas-Editor)
@@ -27,15 +27,25 @@ Previously a Software Engineer Intern at **Microsoft**, where I built a sharded 
 
 </details>
 
-### Along the way
+## Engineering interests
 
-- Hackathon wins: [SaaS Market Competition](https://x.com/joni_vrbt/status/2028263528583348552?s=20) · [Vibeathon](https://x.com/joni_vrbt/status/2042710597704519848?s=20)
-- Published a patent; **Edu Hub** accepted at 2 academic conferences
-- [LeetCode](https://leetcode.com/u/minianon/): 1,300+ problems, 1,000+ day streak
+- **Languages:** Python, TypeScript, JavaScript, Go, C++ and SQL
+- **Applications:** React, Next.js, FastAPI, Node.js and PostgreSQL
+- **Systems:** Kubernetes, Docker, distributed systems, real-time applications and AI workflows
 
-### Beyond code
+## Along the way
 
-I mentor developers ([500+ sessions on Topmate](https://topmate.io/tusharbhardwaj)), run [Mini Anon Job Alerts](https://whatsapp.com/channel/0029Vb67tYF0rGiSuzXcHw2C) for 3K+ students, and write about engineering and interviews on [Medium](https://medium.com/@minianon).
+- Winner, [SaaS Market Competition](https://x.com/joni_vrbt/status/2028263528583348552?s=20) · Second place, [Vibeathon](https://x.com/joni_vrbt/status/2042710597704519848?s=20)
+- Published patent application; **Edu Hub** research accepted at two academic conferences
+- [LeetCode](https://leetcode.com/u/minianon/): 1,350+ problems solved
+
+## Beyond code
+
+I share what I learn with 27K+ people on LinkedIn, have mentored 500+ developers, and run [Mini Anon Job Alerts](https://whatsapp.com/channel/0029Vb67tYF0rGiSuzXcHw2C), a community of 3K+ job seekers. I also write about engineering, careers and product building.
+
+Explore my [learning resources, mentorship and community](https://topmate.io/tusharbhardwaj), or read my work on [Medium](https://medium.com/@minianon).
+
+## Developer resources and writing
 
 <details>
 <summary>Free resources for developers</summary>
