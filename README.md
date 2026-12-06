@@ -1,21 +1,29 @@
 # Hi, I'm Tushar 👋
 
-I'm a software engineer and independent product builder, known online as **Mini Anon**.
+I'm a software engineer, known online as **Mini Anon**.
 
-I'm a Python developer at **Vitti Capital**. Previously, I interned at **Microsoft (Azure Edge + Platform)**, working on distributed systems and Kubernetes. My interests span backend engineering, AI-powered applications, developer tools and building useful products from scratch.
+I'm a Python developer at **Vitti Capital**. Previously, I interned at **Microsoft**, working on distributed systems and Kubernetes. My interests span backend engineering, AI-powered applications, developer tools and building useful products from scratch.
 
 [Portfolio](https://minianon.in) · [LinkedIn](https://www.linkedin.com/in/minianon) · [X](https://x.com/minianondev) · [Medium](https://medium.com/@minianon)
 
 ## Featured projects
 
-| Project | What it does | Explore |
-| --- | --- | --- |
-| **Weaave** | Visual AI workflows with parallel execution and background processing. | [Live](https://weaave.minianon.in) · [Code](https://github.com/minianon/weaave) |
-| **ShortlistMe** | Turn a resume into a live portfolio with analytics. | [Live](https://shortlistme.site) · [Code](https://github.com/minianon/ShortlistMe) |
-| **MiniMock** | Browser-based visual mockups for design, prototyping and storytelling. | [Live](https://mock.minianon.in) · [Code](https://github.com/minianon/MiniMock) |
-| **PulseAI Prep** | Voice-based AI interview practice and feedback. | [Live](https://ai-interview-platform-pink.vercel.app) · [Code](https://github.com/minianon/PulseAI) |
-| **HireLens** | AI-assisted resume review and candidate comparison for human reviewers. | [Live](https://lens.minianon.in) · [Code](https://github.com/minianon/HireLens) |
-| **MiniLink** | A simple link-in-bio platform. | [Live](https://link.minianon.in) · [Demo](https://www.youtube.com/watch?v=BVS7qoXoRCs) |
+**AI & automation**
+
+- [Weaave](https://weaave.minianon.in) — build visual AI workflows with parallel and background execution. · [Code](https://github.com/minianon/weaave)
+- [AutoPress](https://press.minianon.in) — automated AI editorial platform for news and reports. · [Code](https://github.com/minianon/AutoPress)
+
+**Career & professional development**
+
+- [Revert](https://revert.minianon.in) — a community-first professional networking project.
+- [ShortlistMe](https://shortlistme.site) — turn a resume into a shareable portfolio with visitor analytics. · [Code](https://github.com/minianon/ShortlistMe)
+- [HireLens](https://lens.minianon.in) — AI-assisted resume review and candidate comparison for human reviewers. · [Code](https://github.com/minianon/HireLens)
+- [PulseAI Prep](https://ai-interview-platform-pink.vercel.app) — voice-based interview practice with AI feedback. · [Code](https://github.com/minianon/PulseAI)
+
+**Creator & developer tools**
+
+- [MiniLink](https://link.minianon.in) — customizable link-in-bio pages with click analytics. · [Demo](https://www.youtube.com/watch?v=BVS7qoXoRCs)
+- [MiniMock](https://mock.minianon.in) — browser-based, watermark-free chat and social mockups. · [Code](https://github.com/minianon/MiniMock)
 
 <details>
 <summary>More projects</summary>
