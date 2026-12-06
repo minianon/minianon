@@ -8,14 +8,21 @@ I'm a Python developer at **Vitti Capital**. Previously, I interned at **Microso
 
 ## Featured projects
 
-| Project | What it does | Explore |
-| --- | --- | --- |
-| **Weaave** | Visual AI workflows with parallel execution and background processing. | [Live](https://weaave.minianon.in) · [Code](https://github.com/minianon/weaave) |
-| **ShortlistMe** | Turn a resume into a live portfolio with analytics. | [Live](https://shortlistme.site) · [Code](https://github.com/minianon/ShortlistMe) |
-| **MiniMock** | Browser-based visual mockups for design, prototyping and storytelling. | [Live](https://mock.minianon.in) · [Code](https://github.com/minianon/MiniMock) |
-| **PulseAI Prep** | Voice-based AI interview practice and feedback. | [Live](https://ai-interview-platform-pink.vercel.app) · [Code](https://github.com/minianon/PulseAI) |
-| **HireLens** | AI-assisted resume review and candidate comparison for human reviewers. | [Live](https://lens.minianon.in) · [Code](https://github.com/minianon/HireLens) |
-| **MiniLink** | A simple link-in-bio platform. | [Live](https://link.minianon.in) · [Demo](https://www.youtube.com/watch?v=BVS7qoXoRCs) |
+### AI & Automation
+
+- **Weaave** — Visual AI workflow builder with parallel execution and background processing. [Live](https://weaave.minianon.in) · [Code](https://github.com/minianon/weaave)
+- **AutoPress** — An AI-powered editorial platform for generating articles. [Live](https://press.minianon.in)
+
+### Career & Professional Development
+
+- **ShortlistMe** — Turn a resume into a shareable portfolio with visitor analytics. [Live](https://shortlistme.site) · [Code](https://github.com/minianon/ShortlistMe)
+- **PulseAI Prep** — Voice-based mock interviews with AI feedback. [Live](https://ai-interview-platform-pink.vercel.app) · [Code](https://github.com/minianon/PulseAI)
+- **HireLens** — AI-assisted resume screening, candidate ranking and comparison. [Live](https://lens.minianon.in) · [Code](https://github.com/minianon/HireLens)
+
+### Creator & Developer Tools
+
+- **MiniMock** — Watermark-free chat, social media and AI interface mockups. [Live](https://mock.minianon.in) · [Code](https://github.com/minianon/MiniMock)
+- **MiniLink** — A free, customizable link-in-bio page builder. [Live](https://link.minianon.in) · [Demo](https://www.youtube.com/watch?v=BVS7qoXoRCs)
 
 <details>
 <summary>More projects</summary>
@@ -41,7 +48,7 @@ I share what I learn with 27K+ people on LinkedIn, have mentored 500+ developers
 
 Explore my [learning resources, mentorship and community](https://topmate.io/tusharbhardwaj), or read my work on [Medium](https://medium.com/@minianon).
 
-## Developer resources and writing
+## Learning resources
 
 <details>
 <summary>Free resources for developers</summary>
