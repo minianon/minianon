@@ -1,8 +1,6 @@
 # Hi, I'm Tushar 👋
 
-I'm a software engineer and independent product builder, known online as **Mini Anon**.
-
-I'm a Python developer at **Vitti Capital**. Previously, I interned at **Microsoft (Azure Edge + Platform)**, working on distributed systems and Kubernetes. My interests span backend engineering, AI-powered applications, developer tools and building useful products from scratch.
+I'm a software engineer known online as **Mini Anon**. I work at **Vitti Capital**, previously interned at **Microsoft (Azure Edge + Platform)**, and build AI applications and developer tools.
 
 [Portfolio](https://minianon.in) · [LinkedIn](https://www.linkedin.com/in/minianon) · [X](https://x.com/minianondev) · [Medium](https://medium.com/@minianon)
 
@@ -10,17 +8,14 @@ I'm a Python developer at **Vitti Capital**. Previously, I interned at **Microso
 
 | Project | What it does | Explore |
 | --- | --- | --- |
-| **AI & Automation** | | |
-| **Weaave** | Visual AI workflow builder with parallel execution and background processing. | [Live](https://weaave.minianon.in) · [Code](https://github.com/minianon/weaave) |
-| **AutoPress** | An AI-powered editorial platform for generating articles. | [Live](https://press.minianon.in) |
-| **Career & Professional Development** | | |
-| **Revert** | Community-first professional networking project. | [Live](https://revert.minianon.in) |
-| **ShortlistMe** | Turn a resume into a shareable portfolio with visitor analytics. | [Live](https://shortlistme.site) · [Code](https://github.com/minianon/ShortlistMe) |
+| **Weaave** | Visual AI workflows with parallel execution. | [Live](https://weaave.minianon.in) · [Code](https://github.com/minianon/weaave) |
+| **AutoPress** | AI-powered editorial platform. | [Live](https://press.minianon.in) |
+| **Revert** | Community-first professional networking. | [Live](https://revert.minianon.in) |
+| **ShortlistMe** | Resume-to-portfolio builder with analytics. | [Live](https://shortlistme.site) · [Code](https://github.com/minianon/ShortlistMe) |
 | **PulseAI Prep** | Voice-based mock interviews with AI feedback. | [Live](https://ai-interview-platform-pink.vercel.app) · [Code](https://github.com/minianon/PulseAI) |
-| **HireLens** | AI-assisted resume review and candidate comparison for human reviewers. | [Live](https://lens.minianon.in) · [Code](https://github.com/minianon/HireLens) |
-| **Creator & Developer Tools** | | |
-| **MiniMock** | Watermark-free fictional chat, social media and AI interface mockups. | [Live](https://mock.minianon.in) · [Code](https://github.com/minianon/MiniMock) |
-| **MiniLink** | A free, customizable link-in-bio page builder. | [Live](https://link.minianon.in) · [Demo](https://www.youtube.com/watch?v=BVS7qoXoRCs) |
+| **HireLens** | AI-assisted resume review for human reviewers. | [Live](https://lens.minianon.in) · [Code](https://github.com/minianon/HireLens) |
+| **MiniMock** | Watermark-free fictional UI mockups. | [Live](https://mock.minianon.in) · [Code](https://github.com/minianon/MiniMock) |
+| **MiniLink** | Customizable link-in-bio pages. | [Live](https://link.minianon.in) · [Demo](https://www.youtube.com/watch?v=BVS7qoXoRCs) |
 
 <details>
 <summary>More projects</summary>
@@ -42,9 +37,9 @@ I'm a Python developer at **Vitti Capital**. Previously, I interned at **Microso
 
 ## Beyond code
 
-I share what I learn with 27K+ people on LinkedIn, have mentored 500+ developers, and run [Mini Anon Job Alerts](https://whatsapp.com/channel/0029Vb67tYF0rGiSuzXcHw2C), a community of 3K+ job seekers. I also write about engineering, careers and product building.
+27K+ on LinkedIn · 500+ developers mentored · 3K+ in [Mini Anon Job Alerts](https://whatsapp.com/channel/0029Vb67tYF0rGiSuzXcHw2C).
 
-Explore my [learning resources, mentorship and community](https://topmate.io/tusharbhardwaj), or read my work on [Medium](https://medium.com/@minianon).
+[Resources and mentorship](https://topmate.io/tusharbhardwaj) · [Writing](https://medium.com/@minianon)
 
 ## Learning resources
 
