@@ -8,6 +8,7 @@ I'm a software engineer known online as **Mini Anon**. I work at **Vitti Capital
 
 | Project | What it does | Explore |
 | --- | --- | --- |
+| **Clackboard** | Mechanical keyboard sounds for any keyboard, on Windows and Mac. | [Live](https://clackboard.minianon.in) · [Download](https://github.com/minianon/clackboard-releases/releases/latest) |
 | **Weaave** | Visual AI workflows with parallel execution. | [Live](https://weaave.minianon.in) · [Code](https://github.com/minianon/weaave) |
 | **AutoPress** | AI-powered editorial platform. | [Live](https://press.minianon.in) |
 | **Revert** | Community-first professional networking. | [Live](https://revert.minianon.in) |
