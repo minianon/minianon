@@ -9,14 +9,14 @@ I'm a software engineer known online as **Mini Anon**. I work at **Vitti Capital
 | Project | What it does | Explore |
 | --- | --- | --- |
 | **Clackboard** | Mechanical keyboard sounds for any keyboard, on Windows and Mac. | [Live](https://clackboard.minianon.in) · [Download](https://github.com/minianon/clackboard-releases/releases/latest) |
+| **Revert** | Community-first professional networking. | [Live](https://revert.minianon.in) |
+| **MiniLink** | Customizable link-in-bio pages. | [Live](https://link.minianon.in) · [Demo](https://www.youtube.com/watch?v=BVS7qoXoRCs) |
+| **ShortlistMe** | Resume-to-portfolio builder with analytics. | [Live](https://shortlistme.site) · [Code](https://github.com/minianon/ShortlistMe) |
 | **Weaave** | Visual AI workflows with parallel execution. | [Live](https://weaave.minianon.in) · [Code](https://github.com/minianon/weaave) |
 | **AutoPress** | AI-powered editorial platform. | [Live](https://press.minianon.in) |
-| **Revert** | Community-first professional networking. | [Live](https://revert.minianon.in) |
-| **ShortlistMe** | Resume-to-portfolio builder with analytics. | [Live](https://shortlistme.site) · [Code](https://github.com/minianon/ShortlistMe) |
 | **PulseAI Prep** | Voice-based mock interviews with AI feedback. | [Live](https://ai-interview-platform-pink.vercel.app) · [Code](https://github.com/minianon/PulseAI) |
 | **HireLens** | AI-assisted resume review for human reviewers. | [Live](https://lens.minianon.in) · [Code](https://github.com/minianon/HireLens) |
 | **MiniMock** | Watermark-free fictional UI mockups. | [Live](https://mock.minianon.in) · [Code](https://github.com/minianon/MiniMock) |
-| **MiniLink** | Customizable link-in-bio pages. | [Live](https://link.minianon.in) · [Demo](https://www.youtube.com/watch?v=BVS7qoXoRCs) |
 
 <details>
 <summary>More projects</summary>
