@@ -1,32 +1,39 @@
 # Hi, I'm Tushar 👋
 
-I'm a software engineer known online as **Mini Anon**. At **Vitti Capital**, I build trading systems and automation. Previously, I interned at **Microsoft**. Outside work, I build and ship my own products, from AI applications to developer tools.
+I'm a software engineer, also known as **Mini Anon**. I like working on things people actually use. Currently at **Vitti Capital**, previously at **Microsoft**.
+
+Building products, learning in public, and sharing what I learn along the way.
 
 [Portfolio](https://minianon.in) · [LinkedIn](https://www.linkedin.com/in/minianon) · [X](https://x.com/minianondev) · [Medium](https://medium.com/@minianon) · [YouTube](https://www.youtube.com/@minianondev)
 
-## Featured projects
+## What I'm building
 
 | Project | What it does | Explore |
 | --- | --- | --- |
-| **Clackboard** | Make any keyboard sound mechanical on Windows and macOS. | [Live](https://clackboard.minianon.in) · [Download](https://github.com/minianon/clackboard-releases/releases/latest) · [Demo](https://www.youtube.com/watch?v=a2Zm6r2e60M) |
-| **Revert** | A community-first platform for career discovery and professional networking (in development). | [Live](https://revert.minianon.in) |
-| **MiniLink** | Create personalized link-in-bio pages with built-in click analytics. | [Live](https://link.minianon.in) · [Demo](https://www.youtube.com/watch?v=VOSVsOchvnk) |
-| **ShortlistMe** | Turn your resume into a professional portfolio website and track visitor engagement. | [Live](https://shortlistme.site) · [Code](https://github.com/minianon/ShortlistMe) · [Demo](https://www.youtube.com/watch?v=MfsYZDbfY50) |
+| **Clackboard** | Give any keyboard realistic mechanical switch sounds on Windows and macOS. | [Live](https://clackboard.minianon.in) · [Download](https://github.com/minianon/clackboard-releases/releases/latest) · [Demo](https://www.youtube.com/watch?v=a2Zm6r2e60M) |
+| **Revert** | A chat-first career community for job seekers. **250+ sign-ups** (in development). | [Live](https://revert.minianon.in) |
+| **MiniLink** | Custom link-in-bio pages with built-in analytics. **65 creators**, visitors from **40+ countries**. | [Live](https://link.minianon.in) · [Demo](https://www.youtube.com/watch?v=VOSVsOchvnk) |
+| **ShortlistMe** | Turn a resume into a live portfolio and see when recruiters read it. **125+ registered users**. | [Live](https://shortlistme.site) · [Code](https://github.com/minianon/ShortlistMe) · [Demo](https://www.youtube.com/watch?v=MfsYZDbfY50) |
 | **Weaave** | Build and execute visual AI workflows with parallel jobs and run history. | [Live](https://weaave.minianon.in) · [Code](https://github.com/minianon/weaave) |
-| **AutoPress** | AI-powered editorial platform. | [Live](https://press.minianon.in) |
-| **PulseAI Prep** | Voice-based mock interviews with AI feedback. | [Live](https://ai-interview-platform-pink.vercel.app) · [Code](https://github.com/minianon/PulseAI) |
-| **HireLens** | AI-assisted resume review for human reviewers. | [Live](https://lens.minianon.in) · [Code](https://github.com/minianon/HireLens) |
-| **MiniMock** | Watermark-free fictional UI mockups. | [Live](https://mock.minianon.in) · [Code](https://github.com/minianon/MiniMock) |
 
 <details>
-<summary>More projects</summary>
+<summary>Other things I've built</summary>
 
+- [**AutoPress**](https://press.minianon.in): AI-powered editorial platform
+- [**PulseAI Prep**](https://ai-interview-platform-pink.vercel.app): voice-based interview practice with AI feedback · [code](https://github.com/minianon/PulseAI)
+- [**HireLens**](https://lens.minianon.in): AI-assisted resume review for human reviewers · [code](https://github.com/minianon/HireLens)
+- [**MiniMock**](https://mock.minianon.in): watermark-free fictional UI mockups · [code](https://github.com/minianon/MiniMock)
 - [**MiniRizz**](https://rizz.minianon.in): AI wingman for better replies · [code](https://github.com/minianon/minirizz)
 - [**AnonBeats**](https://beats.minianon.in): personal, ad-free music player · [code](https://github.com/minianon/AnonBeats)
 - [**Canvas Editor**](https://canvas.minianon.in): minimal 2D canvas editor with cloud persistence · [code](https://github.com/minianon/Canvas-Editor)
 - [**Maze Solver**](https://maze.minianon.in): maze generator and solver with multiple algorithms · [code](https://github.com/minianon/MazeSolver)
 
 </details>
+
+## What I've worked on
+
+- **Vitti Capital** — Real-time trading infrastructure for 150+ symbols, multi-account order execution, and AI-powered market intelligence.
+- **Microsoft** — Distributed Kubernetes controller sharding in Go, using consistent hashing and lease-based ownership to rebalance workloads across replicas.
 
 ## Along the way
 
@@ -68,6 +75,8 @@ I'm a software engineer known online as **Mini Anon**. At **Vitti Capital**, I b
 - [Trilogy Innovations winter internship (2026)](https://medium.com/@minianon/trilogy-innovations-winter-internship-2026-on-campus-interview-experience-7f2e243ac1c6)
 
 </details>
+
+Always open to interesting projects, collaborations, and conversations. [Let's connect on LinkedIn](https://www.linkedin.com/in/minianon).
 
 ---
 
