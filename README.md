@@ -32,8 +32,8 @@ Currently at **Vitti Capital**, previously at **Microsoft**. I build things, lea
 
 ## Engineering experience
 
-- **Vitti Capital** — Real-time trading infrastructure for 150+ symbols, multi-account order execution, and AI-powered market intelligence.
-- **Microsoft** — Distributed Kubernetes controller sharding in Go, using consistent hashing and lease-based ownership to rebalance workloads across replicas.
+- **Vitti Capital** — Built algorithmic trading infrastructure generating **$100K+ in client revenue**, developed a multi-account copy-trading engine, and shipped five production applications.
+- **Microsoft** — Developed a fault-tolerant Kubernetes controller in Go, reducing peak CPU utilization by **28%**.
 
 **Core stack:** Go, Python, TypeScript, C++, React, Next.js, PostgreSQL, Redis, Docker, Kubernetes, Azure and AWS.
 
