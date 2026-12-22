@@ -1,41 +1,41 @@
-# Hi, I'm Tushar 👋
+# Hey, I'm Tushar 👋
 
-I'm a software engineer, also known as **Mini Anon**. I like working on things people actually use. Currently at **Vitti Capital**, previously at **Microsoft**.
+Software engineer, product builder, and creator behind **Mini Anon**.
 
-Building products, learning in public, and sharing what I learn along the way.
+Currently at **Vitti Capital**, previously at **Microsoft**. I build things, learn in public, and share what I learn.
 
 [Portfolio](https://minianon.in) · [LinkedIn](https://www.linkedin.com/in/minianon) · [X](https://x.com/minianondev) · [Medium](https://medium.com/@minianon) · [YouTube](https://www.youtube.com/@minianondev)
 
-## What I'm building
+## Selected work
 
-| Project | What it does | Explore |
-| --- | --- | --- |
-| **Clackboard** | Give any keyboard realistic mechanical switch sounds on Windows and macOS. | [Live](https://clackboard.minianon.in) · [Download](https://github.com/minianon/clackboard-releases/releases/latest) · [Demo](https://www.youtube.com/watch?v=a2Zm6r2e60M) |
-| **Revert** | A chat-first career community for job seekers. **250+ sign-ups** (in development). | [Live](https://revert.minianon.in) |
-| **MiniLink** | Custom link-in-bio pages with built-in analytics. **65 creators**, visitors from **40+ countries**. | [Live](https://link.minianon.in) · [Demo](https://www.youtube.com/watch?v=VOSVsOchvnk) |
-| **ShortlistMe** | Turn a resume into a live portfolio and see when recruiters read it. **125+ registered users**. | [Live](https://shortlistme.site) · [Code](https://github.com/minianon/ShortlistMe) · [Demo](https://www.youtube.com/watch?v=MfsYZDbfY50) |
-| **Weaave** | Build and execute visual AI workflows with parallel jobs and run history. | [Live](https://weaave.minianon.in) · [Code](https://github.com/minianon/weaave) |
+| Project | About |
+| --- | --- |
+| **[Clackboard](https://clackboard.minianon.in)** | Mechanical keyboard sounds for Windows and macOS. · [Watch demo](https://www.youtube.com/watch?v=a2Zm6r2e60M) |
+| **[Revert](https://revert.minianon.in)** | A chat-first professional network for job seekers. **250+ sign-ups** (in development). |
+| **[ShortlistMe](https://shortlistme.site)** | Turn your resume into a live portfolio and track recruiter engagement. **125+ registered users.** · [Watch demo](https://www.youtube.com/watch?v=MfsYZDbfY50) |
+| **[MiniLink](https://link.minianon.in)** | Personalized link-in-bio pages with analytics. **65 creators**, visitors from **40+ countries**. · [Watch demo](https://www.youtube.com/watch?v=VOSVsOchvnk) |
+| **[Weaave](https://weaave.minianon.in)** | Visual AI workflow builder with parallel execution and run history. |
 
 <details>
 <summary>Other things I've built</summary>
 
 - [**AutoPress**](https://press.minianon.in): AI-powered editorial platform
-- [**PulseAI Prep**](https://ai-interview-platform-pink.vercel.app): voice-based interview practice with AI feedback · [code](https://github.com/minianon/PulseAI)
-- [**HireLens**](https://lens.minianon.in): AI-assisted resume review for human reviewers · [code](https://github.com/minianon/HireLens)
-- [**MiniMock**](https://mock.minianon.in): watermark-free fictional UI mockups · [code](https://github.com/minianon/MiniMock)
-- [**MiniRizz**](https://rizz.minianon.in): AI wingman for better replies · [code](https://github.com/minianon/minirizz)
-- [**AnonBeats**](https://beats.minianon.in): personal, ad-free music player · [code](https://github.com/minianon/AnonBeats)
-- [**Canvas Editor**](https://canvas.minianon.in): minimal 2D canvas editor with cloud persistence · [code](https://github.com/minianon/Canvas-Editor)
-- [**Maze Solver**](https://maze.minianon.in): maze generator and solver with multiple algorithms · [code](https://github.com/minianon/MazeSolver)
+- [**PulseAI Prep**](https://ai-interview-platform-pink.vercel.app): voice-based interview practice with AI feedback
+- [**HireLens**](https://lens.minianon.in): AI-assisted resume review for human reviewers
+- [**MiniMock**](https://mock.minianon.in): watermark-free fictional UI mockups
+- [**MiniRizz**](https://rizz.minianon.in): AI wingman for better replies
+- [**AnonBeats**](https://beats.minianon.in): personal, ad-free music player
+- [**Canvas Editor**](https://canvas.minianon.in): minimal 2D canvas editor with cloud persistence
+- [**Maze Solver**](https://maze.minianon.in): maze generator and solver with multiple algorithms
 
 </details>
 
-## What I've worked on
+## Engineering experience
 
 - **Vitti Capital** — Real-time trading infrastructure for 150+ symbols, multi-account order execution, and AI-powered market intelligence.
 - **Microsoft** — Distributed Kubernetes controller sharding in Go, using consistent hashing and lease-based ownership to rebalance workloads across replicas.
 
-## Along the way
+## Milestones
 
 - Winner, [SaaS Market Competition](https://x.com/joni_vrbt/status/2028263528583348552?s=20)
 - Prize winner (2nd place), [Vibeathon](https://x.com/joni_vrbt/status/2042710597704519848?s=20)
@@ -44,13 +44,13 @@ Building products, learning in public, and sharing what I learn along the way.
 - [LeetCode](https://leetcode.com/u/minianon/): 1,350+ problems solved, 1,000+ day streak
 - Featured in Times Square three times
 
-## Beyond code
+## Community
 
 27K+ on LinkedIn · 9.5K+ on X · 500+ developers mentored (Top 0.1% on Topmate) · 3K+ in [Mini Anon Job Alerts](https://whatsapp.com/channel/0029Vb67tYF0rGiSuzXcHw2C).
 
 [Resources and mentorship](https://topmate.io/tusharbhardwaj) · [Writing](https://medium.com/@minianon)
 
-## Learning resources
+## Open-source resources
 
 <details>
 <summary>Free resources for developers</summary>
