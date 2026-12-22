@@ -48,7 +48,7 @@ Currently at **Vitti Capital**, previously at **Microsoft**. I build things, lea
 
 ## Community
 
-27K+ on LinkedIn · 700+ on X · 500+ developers mentored (Top 0.1% on Topmate) · 3K+ in [Mini Anon Job Alerts](https://whatsapp.com/channel/0029Vb67tYF0rGiSuzXcHw2C).
+27K+ on LinkedIn · 700+ on X · 500+ developers mentored (Top 0.1% on [Topmate](https://topmate.io/tusharbhardwaj)) · 3K+ in [Mini Anon Job Alerts](https://whatsapp.com/channel/0029Vb67tYF0rGiSuzXcHw2C).
 
 [Resources and mentorship](https://topmate.io/tusharbhardwaj) · [Writing](https://medium.com/@minianon)
 
