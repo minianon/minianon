@@ -4,16 +4,16 @@ Software engineer, product builder, and creator behind **Mini Anon**.
 
 Currently at **Vitti Capital**, previously at **Microsoft**. I build things, learn in public, and share what I learn.
 
-[Portfolio](https://minianon.in) · [LinkedIn](https://www.linkedin.com/in/minianon) · [X](https://x.com/minianondev) · [Medium](https://medium.com/@minianon) · [YouTube](https://www.youtube.com/@minianondev)
+[Portfolio](https://minianon.in) · [Résumé](https://minianon.in/resume) · [LinkedIn](https://www.linkedin.com/in/minianon) · [X](https://x.com/minianondev) · [Medium](https://medium.com/@minianon) · [YouTube](https://www.youtube.com/@minianondev)
 
 ## Selected work
 
 | Project | About |
 | --- | --- |
-| **[Clackboard](https://clackboard.minianon.in)** | Mechanical keyboard sounds for Windows and macOS. · [Watch demo](https://www.youtube.com/watch?v=a2Zm6r2e60M) |
 | **[Revert](https://revert.minianon.in)** | A chat-first professional network for job seekers. **250+ sign-ups** (in development). |
 | **[ShortlistMe](https://shortlistme.site)** | Turn your resume into a live portfolio and track recruiter engagement. **125+ registered users.** · [Watch demo](https://www.youtube.com/watch?v=MfsYZDbfY50) |
 | **[MiniLink](https://link.minianon.in)** | Personalized link-in-bio pages with analytics. **65 creators**, visitors from **40+ countries**. · [Watch demo](https://www.youtube.com/watch?v=VOSVsOchvnk) |
+| **[Clackboard](https://clackboard.minianon.in)** | Mechanical keyboard sounds for Windows and macOS. · [Watch demo](https://www.youtube.com/watch?v=a2Zm6r2e60M) |
 | **[Weaave](https://weaave.minianon.in)** | Visual AI workflow builder with parallel execution and run history. |
 
 <details>
@@ -35,13 +35,15 @@ Currently at **Vitti Capital**, previously at **Microsoft**. I build things, lea
 - **Vitti Capital** — Real-time trading infrastructure for 150+ symbols, multi-account order execution, and AI-powered market intelligence.
 - **Microsoft** — Distributed Kubernetes controller sharding in Go, using consistent hashing and lease-based ownership to rebalance workloads across replicas.
 
+**Core stack:** Go, Python, TypeScript, C++, React, Next.js, PostgreSQL, Redis, Docker, Kubernetes, Azure and AWS.
+
 ## Milestones
 
 - Winner, [SaaS Market Competition](https://x.com/joni_vrbt/status/2028263528583348552?s=20)
 - Prize winner (2nd place), [Vibeathon](https://x.com/joni_vrbt/status/2042710597704519848?s=20)
 - 7th place, New Year Codeathon 2025 — organized by Saksham AI and supported by Microsoft
 - Published patent application; **Edu Hub** research accepted at two academic conferences
-- [LeetCode](https://leetcode.com/u/minianon/): 1,350+ problems solved, 1,000+ day streak
+- [LeetCode](https://leetcode.com/u/minianon/): 1,360+ problems solved, 1,100+ day streak
 - Featured in Times Square three times
 
 ## Community
