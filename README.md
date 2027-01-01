@@ -1,16 +1,21 @@
 # Hey, I'm Tushar 👋
 
-Software engineer, product builder, and creator behind **Mini Anon**.
-
-Currently at **Vitti Capital**, previously at **Microsoft**. I build things, learn in public, and share what I learn.
+I build trading infrastructure at **Vitti Capital** and ship my own products on the side as **Mini Anon**. Previously at **Microsoft**.
 
 [Portfolio](https://minianon.in) · [Résumé](https://minianon.in/resume) · [LinkedIn](https://www.linkedin.com/in/minianon) · [X](https://x.com/minianondev) · [Medium](https://medium.com/@minianon) · [YouTube](https://www.youtube.com/@minianondev)
+
+## Engineering experience
+
+- **Vitti Capital** — Built algorithmic trading infrastructure generating **$200K+ in client revenue**, developed a multi-account copy-trading engine, and shipped five production applications.
+- **Microsoft** — Developed a fault-tolerant Kubernetes controller in Go, reducing peak CPU utilization by **28%**.
+
+**Core stack:** Go, Python, TypeScript, C++, React, Next.js, PostgreSQL, Redis, Docker, Kubernetes, Azure and AWS.
 
 ## Selected work
 
 | Project | About |
 | --- | --- |
-| **[Revert](https://revert.minianon.in)** | A chat-first professional network for job seekers. **250+ sign-ups** (in development). |
+| **[Revert](https://revert.minianon.in)** | A chat-first professional network for job seekers. **250+ sign-ups.** |
 | **[ShortlistMe](https://shortlistme.site)** | Turn your resume into a live portfolio and track recruiter engagement. **125+ registered users.** · [Watch demo](https://www.youtube.com/watch?v=MfsYZDbfY50) |
 | **[MiniLink](https://link.minianon.in)** | Personalized link-in-bio pages with analytics. **65 creators**, visitors from **40+ countries**. · [Watch demo](https://www.youtube.com/watch?v=VOSVsOchvnk) |
 | **[Clackboard](https://clackboard.minianon.in)** | Mechanical keyboard sounds for Windows and macOS. · [Watch demo](https://www.youtube.com/watch?v=a2Zm6r2e60M) |
@@ -32,21 +37,12 @@ Currently at **Vitti Capital**, previously at **Microsoft**. I build things, lea
 
 </details>
 
-## Engineering experience
-
-- **Vitti Capital** — Built algorithmic trading infrastructure generating **$100K+ in client revenue**, developed a multi-account copy-trading engine, and shipped five production applications.
-- **Microsoft** — Developed a fault-tolerant Kubernetes controller in Go, reducing peak CPU utilization by **28%**.
-
-**Core stack:** Go, Python, TypeScript, C++, React, Next.js, PostgreSQL, Redis, Docker, Kubernetes, Azure and AWS.
-
 ## Milestones
 
 - Winner, [SaaS Market Competition](https://x.com/joni_vrbt/status/2028263528583348552?s=20)
 - Prize winner (2nd place), [Vibeathon](https://x.com/joni_vrbt/status/2042710597704519848?s=20)
-- 7th place, New Year Codeathon 2025 — organized by Saksham AI and supported by Microsoft
 - Published patent application; **Edu Hub** research accepted at two academic conferences
 - [LeetCode](https://leetcode.com/u/minianon/): 1,360+ problems solved, 1,100+ day streak
-- Featured in Times Square three times
 
 ## Community
 
