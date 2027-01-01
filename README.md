@@ -14,11 +14,13 @@ Currently at **Vitti Capital**, previously at **Microsoft**. I build things, lea
 | **[ShortlistMe](https://shortlistme.site)** | Turn your resume into a live portfolio and track recruiter engagement. **125+ registered users.** · [Watch demo](https://www.youtube.com/watch?v=MfsYZDbfY50) |
 | **[MiniLink](https://link.minianon.in)** | Personalized link-in-bio pages with analytics. **65 creators**, visitors from **40+ countries**. · [Watch demo](https://www.youtube.com/watch?v=VOSVsOchvnk) |
 | **[Clackboard](https://clackboard.minianon.in)** | Mechanical keyboard sounds for Windows and macOS. · [Watch demo](https://www.youtube.com/watch?v=a2Zm6r2e60M) |
-| **[Weaave](https://weaave.minianon.in)** | Visual AI workflow builder with parallel execution and run history. |
+| **[Knuckle Highway](https://knuckle.minianon.in)** | 3D multiplayer motorbike combat racer that runs in the browser. · [Watch demo](https://www.youtube.com/watch?v=JWxRYihfV4M) |
+| **[Conductor](https://conductor-ebon.vercel.app)** | Conduct a storm with your hands and voice, using live hand tracking and generative audio. · [Watch demo](https://www.youtube.com/watch?v=LO_ResNnQR4) |
 
 <details>
 <summary>Other things I've built</summary>
 
+- [**Weaave**](https://weaave.minianon.in): visual AI workflow builder with parallel execution and run history
 - [**AutoPress**](https://press.minianon.in): AI-powered editorial platform
 - [**PulseAI Prep**](https://ai-interview-platform-pink.vercel.app): voice-based interview practice with AI feedback
 - [**HireLens**](https://lens.minianon.in): AI-assisted resume review for human reviewers
