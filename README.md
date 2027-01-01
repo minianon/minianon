@@ -15,7 +15,7 @@ Currently at **Vitti Capital**, previously at **Microsoft**. I build things, lea
 | **[MiniLink](https://link.minianon.in)** | Personalized link-in-bio pages with analytics. **65 creators**, visitors from **40+ countries**. · [Watch demo](https://www.youtube.com/watch?v=VOSVsOchvnk) |
 | **[Clackboard](https://clackboard.minianon.in)** | Mechanical keyboard sounds for Windows and macOS. · [Watch demo](https://www.youtube.com/watch?v=a2Zm6r2e60M) |
 | **[Knuckle Highway](https://knuckle.minianon.in)** | 3D multiplayer motorbike combat racer that runs in the browser. · [Watch demo](https://www.youtube.com/watch?v=JWxRYihfV4M) |
-| **[Conductor](https://conductor-ebon.vercel.app)** | Conduct a storm with your hands and voice, using live hand tracking and generative audio. · [Watch demo](https://www.youtube.com/watch?v=LO_ResNnQR4) |
+| **[Conductor](https://conductor.minianon.in)** | Conduct a storm with your hands and voice, using live hand tracking and generative audio. · [Watch demo](https://www.youtube.com/watch?v=LO_ResNnQR4) |
 
 <details>
 <summary>Other things I've built</summary>
