@@ -1,12 +1,12 @@
 # Hey, I'm Tushar 👋
 
-I build trading infrastructure at **Vitti Capital** and ship my own products on the side as **Mini Anon**. Before this, I was a software engineering intern at **Microsoft**.
+I build automated trading infrastructure at **Vitti Capital** and ship my own products on the side as **Mini Anon**. Before this, I was a software engineering intern at **Microsoft**.
 
 [Portfolio](https://minianon.in) · [Résumé](https://minianon.in/resume) · [LinkedIn](https://www.linkedin.com/in/minianon) · [Email](mailto:tusharbhardwaj2617@gmail.com)
 
 ## What I do at work
 
-- **Vitti Capital** (now): built algorithmic trading infrastructure generating **$200K+ in client revenue**, a multi-account copy-trading engine, and five production applications.
+- **Vitti Capital** (now): built automated trading infrastructure generating **$200K+ in client revenue**, a multi-account copy-trading engine, and five production applications.
 - **Microsoft** (SWE Intern, 2025): built a fault-tolerant Kubernetes controller in Go that cut peak CPU use by **28%**. See the idea in code: [ControllerSync](https://github.com/minianon/ControllerSync).
 
 I mostly work with Go, Python, TypeScript, C++, React, Next.js, PostgreSQL, Redis, Docker, Kubernetes, Azure and AWS.
