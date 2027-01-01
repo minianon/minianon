@@ -1,30 +1,29 @@
 # Hey, I'm Tushar 👋
 
-I build trading infrastructure at **Vitti Capital** and ship my own products on the side as **Mini Anon**. Previously at **Microsoft**.
+I build trading infrastructure at **Vitti Capital** and ship my own products on the side as **Mini Anon**. Before this, I was a software engineering intern at **Microsoft**.
 
-[Portfolio](https://minianon.in) · [Résumé](https://minianon.in/resume) · [LinkedIn](https://www.linkedin.com/in/minianon) · [X](https://x.com/minianondev) · [Medium](https://medium.com/@minianon) · [YouTube](https://www.youtube.com/@minianondev) · [Topmate](https://topmate.io/tusharbhardwaj) · [Email](mailto:tusharbhardwaj2617@gmail.com) · [All links](https://link.minianon.in/tusharbhardwaj)
+[Portfolio](https://minianon.in) · [Résumé](https://minianon.in/resume) · [LinkedIn](https://www.linkedin.com/in/minianon) · [Email](mailto:tusharbhardwaj2617@gmail.com)
 
-## Engineering experience
+## What I do at work
 
-- **Vitti Capital** — Built algorithmic trading infrastructure generating **$200K+ in client revenue**, developed a multi-account copy-trading engine, and shipped five production applications.
-- **Microsoft (SWE Intern)** — Developed a fault-tolerant Kubernetes controller in Go, reducing peak CPU utilization by **28%**.
+- **Vitti Capital** (now): built algorithmic trading infrastructure generating **$200K+ in client revenue**, a multi-account copy-trading engine, and five production applications.
+- **Microsoft** (SWE Intern, 2025): built a fault-tolerant Kubernetes controller in Go that cut peak CPU use by **28%**. See the idea in code: [ControllerSync](https://github.com/minianon/ControllerSync).
 
-**Core stack:** Go, Python, TypeScript, C++, React, Next.js, PostgreSQL, Redis, Docker, Kubernetes, Azure and AWS.
+I mostly work with Go, Python, TypeScript, C++, React, Next.js, PostgreSQL, Redis, Docker, Kubernetes, Azure and AWS.
 
-## Selected work
+## What I've built
 
-| Project | About |
-| --- | --- |
-| **[Revert](https://revert.minianon.in)** | A chat-first professional network for job seekers. **250+ sign-ups.** |
-| **[ShortlistMe](https://shortlistme.site)** | Turn your resume into a live portfolio and track recruiter engagement. **125+ registered users.** · [Watch demo](https://www.youtube.com/watch?v=MfsYZDbfY50) |
-| **[MiniLink](https://link.minianon.in)** | Personalized link-in-bio pages with analytics. **65 creators**, visitors from **40+ countries**. · [Watch demo](https://www.youtube.com/watch?v=VOSVsOchvnk) |
-| **[Clackboard](https://clackboard.minianon.in)** | Mechanical keyboard sounds for Windows and macOS. · [Watch demo](https://www.youtube.com/watch?v=a2Zm6r2e60M) |
-| **[Knuckle Highway](https://knuckle.minianon.in)** | 3D multiplayer motorbike combat racer that runs in the browser. · [Watch demo](https://www.youtube.com/watch?v=JWxRYihfV4M) |
-| **[Conductor](https://conductor.minianon.in)** | Conduct a storm with your hands and voice, using live hand tracking and generative audio. · [Watch demo](https://www.youtube.com/watch?v=LO_ResNnQR4) |
-| **[ControllerSync](https://github.com/minianon/ControllerSync)** | Sharded Kubernetes controller in Go that spreads work across replicas with consistent hashing. |
+| Product | What it does | Demo |
+| --- | --- | --- |
+| **[Revert](https://revert.minianon.in)** | A chat-first professional network for job seekers. **250+ sign-ups.** | |
+| **[ShortlistMe](https://shortlistme.site)** | Turns your resume into a live portfolio and shows who reads it. **125+ users.** | [Watch](https://www.youtube.com/watch?v=MfsYZDbfY50) |
+| **[MiniLink](https://link.minianon.in)** | Link-in-bio pages with analytics. **65 creators**, visitors from **40+ countries.** | [Watch](https://www.youtube.com/watch?v=VOSVsOchvnk) |
+| **[Clackboard](https://clackboard.minianon.in)** | Makes any keyboard sound mechanical, on Windows and macOS. | [Watch](https://www.youtube.com/watch?v=a2Zm6r2e60M) |
+
+**Just for fun, in your browser:** race and fight on motorbikes in [Knuckle Highway](https://knuckle.minianon.in) ([demo](https://www.youtube.com/watch?v=JWxRYihfV4M)), or control a storm with your hands in [Conductor](https://conductor.minianon.in) ([demo](https://www.youtube.com/watch?v=LO_ResNnQR4)).
 
 <details>
-<summary>Other things I've built</summary>
+<summary>More projects</summary>
 
 - [**Weaave**](https://weaave.minianon.in): visual AI workflow builder with parallel execution and run history
 - [**AutoPress**](https://press.minianon.in): AI-powered editorial platform
@@ -38,46 +37,25 @@ I build trading infrastructure at **Vitti Capital** and ship my own products on 
 
 </details>
 
-## Milestones
+## Free for developers
 
-- Winner, [SaaS Market Competition](https://x.com/joni_vrbt/status/2028263528583348552?s=20)
-- Prize winner (2nd place), [Vibeathon](https://x.com/joni_vrbt/status/2042710597704519848?s=20)
-- Published patent application; **Edu Hub** research accepted at two academic conferences
-- [LeetCode](https://leetcode.com/u/minianon/): 1,360+ problems solved, 1,100+ day streak
+- **System design:** [a free course](https://github.com/minianon/System-Design), based on [Karan Pratap Singh's](https://github.com/karanpratapsingh/system-design)
+- **Quick revision notes:** [OS](https://github.com/minianon/1Shot-OS) · [DBMS](https://github.com/minianon/1Shot-DBMS) · [Networks](https://github.com/minianon/1Shot-CN) · [SQL](https://github.com/minianon/1Shot-SQL) · [OOP](https://github.com/minianon/1Shot-OOPS) · [Git and GitHub](https://github.com/minianon/github_basics)
+- **Interview practice:** [LeetCode questions by company](https://github.com/minianon/LeetCode-Questions-CompanyWise) · [HR questions](https://github.com/minianon/Most-common-HR-interview-questions) · [for senior engineers](https://github.com/minianon/Resources-for-Senior-Software-Engineer)
+- **My interview experiences:** [Microsoft](https://medium.com/@minianon/microsoft-swe-intern-hyderabad-bengaluru-noida-sep-2024-offer-28f71a07adce) · [Stripe](https://medium.com/@minianon/stripe-technical-team-screen-interview-experience-3a6a9f958075) · [CRED](https://medium.com/@minianon/cred-backend-intern-machine-coding-round-interview-experience-66a3e28abb90) · [Eightfold.ai](https://medium.com/@minianon/inside-eightfold-ais-agentic-ai-internship-hiring-process-2026-f86dcb625aa8) · [Optum](https://medium.com/@minianon/optum-data-engineering-interview-experience-mumbai-818b53371fde) · [Trilogy](https://medium.com/@minianon/trilogy-innovations-winter-internship-2026-on-campus-interview-experience-7f2e243ac1c6)
+- **1:1 help:** [book a session on Topmate](https://topmate.io/tusharbhardwaj). I've mentored 500+ developers and I'm in the top 0.1% of mentors there.
 
-## Community
+## Recognition
 
-27K+ on LinkedIn · 700+ on X · 500+ developers mentored (Top 0.1% on [Topmate](https://topmate.io/tusharbhardwaj)) · 3K+ in [Mini Anon Job Alerts](https://whatsapp.com/channel/0029Vb67tYF0rGiSuzXcHw2C).
+- Won the [SaaS Market Competition](https://x.com/joni_vrbt/status/2028263528583348552?s=20) and placed 2nd at [Vibeathon](https://x.com/joni_vrbt/status/2042710597704519848?s=20)
+- Published a patent application, and had **Edu Hub** research accepted at two academic conferences
+- Solved 1,360+ problems on [LeetCode](https://leetcode.com/u/minianon/), with a 1,100+ day streak
 
-[Resources and mentorship](https://topmate.io/tusharbhardwaj) · [Writing](https://medium.com/@minianon)
+## Let's talk
 
-## Open-source resources
+I'm always open to interesting projects and collaborations. [Email me](mailto:tusharbhardwaj2617@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/minianon), where I post for 27K+ people.
 
-<details>
-<summary>Free resources for developers</summary>
-
-- [System Design](https://github.com/minianon/System-Design): a free learning resource based on [Karan Pratap Singh's System Design course](https://github.com/karanpratapsingh/system-design)
-- One-shot revision notes: [OS](https://github.com/minianon/1Shot-OS) · [DBMS](https://github.com/minianon/1Shot-DBMS) · [CN](https://github.com/minianon/1Shot-CN) · [SQL](https://github.com/minianon/1Shot-SQL) · [OOPS](https://github.com/minianon/1Shot-OOPS)
-- [Company-wise LeetCode questions](https://github.com/minianon/LeetCode-Questions-CompanyWise)
-- [Common HR interview questions](https://github.com/minianon/Most-common-HR-interview-questions)
-- [Resources for senior engineers](https://github.com/minianon/Resources-for-Senior-Software-Engineer)
-- [GitHub basics](https://github.com/minianon/github_basics)
-
-</details>
-
-<details>
-<summary>Interview experiences I've written</summary>
-
-- [Microsoft SWE Internship (off-campus, 2025)](https://medium.com/@minianon/microsoft-swe-intern-hyderabad-bengaluru-noida-sep-2024-offer-28f71a07adce)
-- [Stripe technical screen](https://medium.com/@minianon/stripe-technical-team-screen-interview-experience-3a6a9f958075)
-- [CRED backend intern: machine coding round](https://medium.com/@minianon/cred-backend-intern-machine-coding-round-interview-experience-66a3e28abb90)
-- [Eightfold.ai agentic AI internship (2026)](https://medium.com/@minianon/inside-eightfold-ais-agentic-ai-internship-hiring-process-2026-f86dcb625aa8)
-- [Optum data engineering](https://medium.com/@minianon/optum-data-engineering-interview-experience-mumbai-818b53371fde)
-- [Trilogy Innovations winter internship (2026)](https://medium.com/@minianon/trilogy-innovations-winter-internship-2026-on-campus-interview-experience-7f2e243ac1c6)
-
-</details>
-
-Always open to interesting projects, collaborations, and conversations. [Let's connect on LinkedIn](https://www.linkedin.com/in/minianon).
+You can also find me on [X](https://x.com/minianondev), [YouTube](https://www.youtube.com/@minianondev) and [Medium](https://medium.com/@minianon), get [daily job alerts on WhatsApp](https://whatsapp.com/channel/0029Vb67tYF0rGiSuzXcHw2C), or see [all my links](https://link.minianon.in/tusharbhardwaj).
 
 ---
 
