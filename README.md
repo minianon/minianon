@@ -2,7 +2,7 @@
 
 I build trading infrastructure at **Vitti Capital** and ship my own products on the side as **Mini Anon**. Previously at **Microsoft**.
 
-[Portfolio](https://minianon.in) · [Résumé](https://minianon.in/resume) · [LinkedIn](https://www.linkedin.com/in/minianon) · [X](https://x.com/minianondev) · [Medium](https://medium.com/@minianon) · [YouTube](https://www.youtube.com/@minianondev)
+[Portfolio](https://minianon.in) · [Résumé](https://minianon.in/resume) · [LinkedIn](https://www.linkedin.com/in/minianon) · [X](https://x.com/minianondev) · [Medium](https://medium.com/@minianon) · [YouTube](https://www.youtube.com/@minianondev) · [Email](mailto:tusharbhardwaj2617@gmail.com)
 
 ## Engineering experience
 
