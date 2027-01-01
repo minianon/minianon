@@ -17,7 +17,7 @@ I mostly work with Go, Python, TypeScript, C++, React, Next.js, PostgreSQL, Redi
 | --- | --- | --- |
 | **[Revert](https://revert.minianon.in)** | A chat-first professional network for job seekers. **250+ sign-ups.** | |
 | **[ShortlistMe](https://shortlistme.site)** | Turns your resume into a live portfolio and shows who reads it. **125+ users.** | [Watch](https://www.youtube.com/watch?v=MfsYZDbfY50) |
-| **[MiniLink](https://link.minianon.in)** | Link-in-bio pages with analytics. **65 creators**, visitors from **40+ countries.** | [Watch](https://www.youtube.com/watch?v=VOSVsOchvnk) |
+| **[MiniLink](https://link.minianon.in)** | Link-in-bio pages with analytics. **70+ creators**, visitors from **45+ countries.** | [Watch](https://www.youtube.com/watch?v=VOSVsOchvnk) |
 | **[Clackboard](https://clackboard.minianon.in)** | Makes any keyboard sound mechanical, on Windows and macOS. | [Watch](https://www.youtube.com/watch?v=a2Zm6r2e60M) |
 
 **Just for fun, in your browser:** race and fight on motorbikes in [Knuckle Highway](https://knuckle.minianon.in) ([demo](https://www.youtube.com/watch?v=JWxRYihfV4M)), or control a storm with your hands in [Conductor](https://conductor.minianon.in) ([demo](https://www.youtube.com/watch?v=LO_ResNnQR4)).
