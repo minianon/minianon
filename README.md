@@ -1,6 +1,6 @@
 # Hey, I'm Tushar 👋
 
-I build automated trading infrastructure at **Vitti Capital** and ship my own products on the side as **Mini Anon**. Before this, I was a software engineering intern at **Microsoft**.
+I'm a software engineer at **Vitti Capital**, where I build automated trading systems. In my free time, I build my own products. Online, people know me as **Mini Anon**. Before this, I was an intern at **Microsoft**.
 
 [Portfolio](https://minianon.in) · [Résumé](https://minianon.in/resume) · [LinkedIn](https://www.linkedin.com/in/minianon) · [Email](mailto:tusharbhardwaj2617@gmail.com)
 
