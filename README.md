@@ -2,7 +2,7 @@
 
 I build trading infrastructure at **Vitti Capital** and ship my own products on the side as **Mini Anon**. Previously at **Microsoft**.
 
-[Portfolio](https://minianon.in) · [Résumé](https://minianon.in/resume) · [LinkedIn](https://www.linkedin.com/in/minianon) · [X](https://x.com/minianondev) · [Medium](https://medium.com/@minianon) · [YouTube](https://www.youtube.com/@minianondev) · [Email](mailto:tusharbhardwaj2617@gmail.com)
+[Portfolio](https://minianon.in) · [Résumé](https://minianon.in/resume) · [LinkedIn](https://www.linkedin.com/in/minianon) · [X](https://x.com/minianondev) · [Medium](https://medium.com/@minianon) · [YouTube](https://www.youtube.com/@minianondev) · [Topmate](https://topmate.io/tusharbhardwaj) · [Email](mailto:tusharbhardwaj2617@gmail.com) · [All links](https://link.minianon.in/tusharbhardwaj)
 
 ## Engineering experience
 
@@ -21,6 +21,7 @@ I build trading infrastructure at **Vitti Capital** and ship my own products on 
 | **[Clackboard](https://clackboard.minianon.in)** | Mechanical keyboard sounds for Windows and macOS. · [Watch demo](https://www.youtube.com/watch?v=a2Zm6r2e60M) |
 | **[Knuckle Highway](https://knuckle.minianon.in)** | 3D multiplayer motorbike combat racer that runs in the browser. · [Watch demo](https://www.youtube.com/watch?v=JWxRYihfV4M) |
 | **[Conductor](https://conductor.minianon.in)** | Conduct a storm with your hands and voice, using live hand tracking and generative audio. · [Watch demo](https://www.youtube.com/watch?v=LO_ResNnQR4) |
+| **[ControllerSync](https://github.com/minianon/ControllerSync)** | Sharded Kubernetes controller in Go that spreads work across replicas with consistent hashing. |
 
 <details>
 <summary>Other things I've built</summary>
