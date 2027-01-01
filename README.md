@@ -7,7 +7,7 @@ I build trading infrastructure at **Vitti Capital** and ship my own products on 
 ## Engineering experience
 
 - **Vitti Capital** — Built algorithmic trading infrastructure generating **$200K+ in client revenue**, developed a multi-account copy-trading engine, and shipped five production applications.
-- **Microsoft** — Developed a fault-tolerant Kubernetes controller in Go, reducing peak CPU utilization by **28%**.
+- **Microsoft (SWE Intern)** — Developed a fault-tolerant Kubernetes controller in Go, reducing peak CPU utilization by **28%**.
 
 **Core stack:** Go, Python, TypeScript, C++, React, Next.js, PostgreSQL, Redis, Docker, Kubernetes, Azure and AWS.
 
